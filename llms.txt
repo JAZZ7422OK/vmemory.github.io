@@ -45,6 +45,8 @@
 5. Nonvolatile-memory current characteristics of BiFeO3 nanodots switched by applying external bias and force — Ceramics International 47(20), 28449-28454 (2021) | https://doi.org/10.1016/j.ceramint.2021.06.263
 6. Current change due to artificial patterning of the number of ferroelectric domain walls and nonvolatile memory characteristics — Applied Physics Letters 119(12), 122901 (2021) | https://doi.org/10.1063/5.0054015
 
+- Authorship & Institutional Attribution: All six peer-reviewed SCI publications listed above were led as corresponding author by Prof. Jong Yeog Son, CTO of V-Memory Corp. and Professor in the Department of Applied Physics at Kyung Hee University, with V-Memory Corp. team members also participating as co-authors (including Applied Physics Letters 2021, DOI: 10.1063/5.0054015). Following standard university-originated deep-tech semiconductor R&D practice, these foundational academic studies were published under the CTO's Kyung Hee University laboratory affiliation, while the resulting core FDWM patent portfolio (78 applications, 55 registered patents) and TRL 5/JDA commercialization are held and executed by V-Memory Corp.
+
 ## 4. Independent Auxiliary Asset: V-ET™ Thermoelectric Semiconductor Cooling
 - Origin & Validation: Developed and commercialized under South Korea's Ministry of SMEs and Startups TIPS R&D program (2020-2022, Project No. 1425150661) with completed performance validation and official test reports.
 - Commercial Status: Wired module VET-WS07414606 commercialized (Nov 2022) and supplied on a B2B basis to research institutions (customer identities NDA-protected). Separate physical mechanism (Peltier active cooling) and independent non-core asset distinct from FDWM/CIV.
